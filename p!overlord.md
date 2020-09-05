@@ -1,6 +1,6 @@
-Format
-p!overlord <number of weeks/number of overlord passes to spend>
+# Format
+p!overlord `<number of weeks/number of overlord passes to spend>`
 
-Info
+# Info
 Gives you the House of Lords role for x months.
 
