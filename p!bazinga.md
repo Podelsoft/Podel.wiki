@@ -1,5 +1,5 @@
 # Format
-p!bazinga <user/nothing>
+p!bazinga `<user/nothing>`
 
 # Info
 Puts your avatar in this image (over sheldon's face).
